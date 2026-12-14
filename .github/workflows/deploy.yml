@@ -1,0 +1,33 @@
+
+name: Deploy chance-jugend.de
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy to STRATO
+        uses: appleboy/ssh-action@v1.2.2
+        with:
+          host: ${{ secrets.STRATO_HOST }}
+          username: ${{ secrets.STRATO_USER }}
+          key: ${{ secrets.STRATO_KEY }}
+          port: 22
+          fingerprint: SHA256:1gx2w8Rtv3wCgi7Jh8myf/KVd72cRQbow03UP8P095Q
+          script: |
+            set -e
+            cd /home/www/chance-jugend
+            git pull --ff-only origin main
