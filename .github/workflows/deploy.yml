@@ -19,16 +19,44 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Configure SSH
+        env:
+          STRATO_KEY: ${{ secrets.STRATO_KEY }}
+          STRATO_HOST: ${{ secrets.STRATO_HOST }}
+        run: |
+          set -euo pipefail
+
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+
+          printf '%s\n' "$STRATO_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+
+          ssh-keygen -y -f ~/.ssh/id_ed25519 > /dev/null
+
+          ssh-keyscan -t ed25519 -H "$STRATO_HOST" > ~/.ssh/known_hosts 2>/dev/null
+
+          actual="$(ssh-keygen -lf ~/.ssh/known_hosts -E sha256 | awk '{print $2}')"
+          expected="SHA256:1gx2w8Rtv3wCgi7Jh8myf/KVd72cRQbow03UP8P095Q"
+
+          if [ "$actual" != "$expected" ]; then
+            echo "STRATO host key fingerprint mismatch"
+            exit 1
+          fi
+
+          chmod 600 ~/.ssh/known_hosts
+
       - name: Deploy to STRATO
-        uses: appleboy/ssh-action@v1.2.2
-        with:
-          host: ${{ secrets.STRATO_HOST }}
-          username: ${{ secrets.STRATO_USER }}
-          key: ${{ secrets.STRATO_KEY }}
-          port: 22
-          fingerprint: SHA256:psLDE8kfhoS9GWrc/GTrdlPvyKPcWcGZv2JxOCvwF3w
-          script: |
-            set -e
-            cd /home/www/chance-jugend
-            git pull --ff-only origin main
-            echo "Deployment erfolgreich"
+        env:
+          STRATO_HOST: ${{ secrets.STRATO_HOST }}
+          STRATO_USER: ${{ secrets.STRATO_USER }}
+        run: |
+          set -euo pipefail
+
+          ssh -i ~/.ssh/id_ed25519 \
+            -o IdentitiesOnly=yes \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o HostKeyAlgorithms=ssh-ed25519 \
+            "$STRATO_USER@$STRATO_HOST" \
+            'set -e; cd /home/www/chance-jugend && git pull --ff-only origin main && echo "Deployment erfolgreich"'
