@@ -1,0 +1,16 @@
+# Chance Jugend Stiftung: Serverregeln für chance-jugend.de
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Immer verschlüsselt ausliefern
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Technische Dateien nicht ausliefern
+RewriteRule (^|/)\.git - [R=404,L]
+RewriteRule ^README\.md$ - [R=404,L]
+
+# Adressen des früheren Auftritts auf die Startseite leiten
+RewriteRule ^index\.php https://chance-jugend.de/ [R=301,L,QSD]
+</IfModule>
