@@ -1,20 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://chance-jugend.de/aktuelles.html</loc></url>
-  <url><loc>https://chance-jugend.de/cooktastic.html</loc></url>
-  <url><loc>https://chance-jugend.de/datenschutz.html</loc></url>
-  <url><loc>https://chance-jugend.de/don-bosco-sachsen.html</loc></url>
-  <url><loc>https://chance-jugend.de/house-of-hope.html</loc></url>
-  <url><loc>https://chance-jugend.de/ich-werde-zeitzeuge.html</loc></url>
-  <url><loc>https://chance-jugend.de/impressum.html</loc></url>
-  <url><loc>https://chance-jugend.de/</loc></url>
-  <url><loc>https://chance-jugend.de/jugendwerk-bamberg.html</loc></url>
-  <url><loc>https://chance-jugend.de/kontakt.html</loc></url>
-  <url><loc>https://chance-jugend.de/life-choices.html</loc></url>
-  <url><loc>https://chance-jugend.de/projekt-initiieren.html</loc></url>
-  <url><loc>https://chance-jugend.de/projekte.html</loc></url>
-  <url><loc>https://chance-jugend.de/schlafsaecke-ukraine.html</loc></url>
-  <url><loc>https://chance-jugend.de/sina.html</loc></url>
-  <url><loc>https://chance-jugend.de/spenden.html</loc></url>
-  <url><loc>https://chance-jugend.de/stiftung.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://chance-jugend.de/aktuelles.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/aktuelles.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/news.html"/></url>
+  <url><loc>https://chance-jugend.de/en/news.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/aktuelles.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/news.html"/></url>
+  <url><loc>https://chance-jugend.de/cooktastic.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/cooktastic.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/cooktastic.html"/></url>
+  <url><loc>https://chance-jugend.de/en/cooktastic.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/cooktastic.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/cooktastic.html"/></url>
+  <url><loc>https://chance-jugend.de/datenschutz.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/datenschutz.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/privacy.html"/></url>
+  <url><loc>https://chance-jugend.de/en/privacy.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/datenschutz.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/privacy.html"/></url>
+  <url><loc>https://chance-jugend.de/don-bosco-sachsen.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/don-bosco-sachsen.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/don-bosco-saxony.html"/></url>
+  <url><loc>https://chance-jugend.de/en/don-bosco-saxony.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/don-bosco-sachsen.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/don-bosco-saxony.html"/></url>
+  <url><loc>https://chance-jugend.de/house-of-hope.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/house-of-hope.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/house-of-hope.html"/></url>
+  <url><loc>https://chance-jugend.de/en/house-of-hope.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/house-of-hope.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/house-of-hope.html"/></url>
+  <url><loc>https://chance-jugend.de/ich-werde-zeitzeuge.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/ich-werde-zeitzeuge.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/ich-werde-zeitzeuge.html"/></url>
+  <url><loc>https://chance-jugend.de/en/ich-werde-zeitzeuge.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/ich-werde-zeitzeuge.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/ich-werde-zeitzeuge.html"/></url>
+  <url><loc>https://chance-jugend.de/impressum.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/impressum.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/legal-notice.html"/></url>
+  <url><loc>https://chance-jugend.de/en/legal-notice.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/impressum.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/legal-notice.html"/></url>
+  <url><loc>https://chance-jugend.de/</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/"/></url>
+  <url><loc>https://chance-jugend.de/en/</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/"/></url>
+  <url><loc>https://chance-jugend.de/jugendwerk-bamberg.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/jugendwerk-bamberg.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/jugendwerk-bamberg.html"/></url>
+  <url><loc>https://chance-jugend.de/en/jugendwerk-bamberg.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/jugendwerk-bamberg.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/jugendwerk-bamberg.html"/></url>
+  <url><loc>https://chance-jugend.de/kontakt.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/kontakt.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/contact.html"/></url>
+  <url><loc>https://chance-jugend.de/en/contact.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/kontakt.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/contact.html"/></url>
+  <url><loc>https://chance-jugend.de/life-choices.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/life-choices.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/life-choices.html"/></url>
+  <url><loc>https://chance-jugend.de/en/life-choices.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/life-choices.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/life-choices.html"/></url>
+  <url><loc>https://chance-jugend.de/projekt-initiieren.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/projekt-initiieren.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/start-a-project.html"/></url>
+  <url><loc>https://chance-jugend.de/en/start-a-project.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/projekt-initiieren.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/start-a-project.html"/></url>
+  <url><loc>https://chance-jugend.de/projekte.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/projekte.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/projects.html"/></url>
+  <url><loc>https://chance-jugend.de/en/projects.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/projekte.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/projects.html"/></url>
+  <url><loc>https://chance-jugend.de/schlafsaecke-ukraine.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/schlafsaecke-ukraine.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/sleeping-bags-ukraine.html"/></url>
+  <url><loc>https://chance-jugend.de/en/sleeping-bags-ukraine.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/schlafsaecke-ukraine.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/sleeping-bags-ukraine.html"/></url>
+  <url><loc>https://chance-jugend.de/sina.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/sina.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/sina.html"/></url>
+  <url><loc>https://chance-jugend.de/en/sina.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/sina.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/sina.html"/></url>
+  <url><loc>https://chance-jugend.de/spenden.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/spenden.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/donate.html"/></url>
+  <url><loc>https://chance-jugend.de/en/donate.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/spenden.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/donate.html"/></url>
+  <url><loc>https://chance-jugend.de/stiftung.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/stiftung.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/about.html"/></url>
+  <url><loc>https://chance-jugend.de/en/about.html</loc><xhtml:link rel="alternate" hreflang="de" href="https://chance-jugend.de/stiftung.html"/><xhtml:link rel="alternate" hreflang="en" href="https://chance-jugend.de/en/about.html"/></url>
 </urlset>

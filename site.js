@@ -1,4 +1,4 @@
-const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('#navigation');toggle?.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));toggle.setAttribute('aria-label',expanded?'Menü öffnen':'Menü schließen');nav.classList.toggle('open',!expanded)});nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')}));document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle?.setAttribute('aria-expanded','false');nav?.classList.remove('open')}});const context=new URLSearchParams(location.search).get('anliegen');const subjects={spenden:'Frage zu Spende oder Spendenbescheinigung',idee:'Eigene Förderidee – erstes Gespräch',cooktastic:'Cooktastic unterstützen','house-of-hope':'House of Hope and Glory unterstützen',foerdern:'Ein bestehendes Projekt fördern','don-bosco-sachsen':'Don Bosco Sachsen unterstützen','life-choices':'Life Choices unterstützen','jugendwerk-bamberg':'Don Bosco Jugendwerk Bamberg unterstützen'};const mail=document.querySelector('#contact-mail');if(mail&&subjects[context])mail.href='mailto:info@chance-jugend.de?subject='+encodeURIComponent(subjects[context]);
+const EN=document.documentElement.lang==='en';const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('#navigation');toggle?.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));toggle.setAttribute('aria-label',expanded?(EN?'Open menu':'Menü öffnen'):(EN?'Close menu':'Menü schließen'));nav.classList.toggle('open',!expanded)});nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')}));document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle?.setAttribute('aria-expanded','false');nav?.classList.remove('open')}});const context=new URLSearchParams(location.search).get('anliegen');const subjects=EN?{spenden:'Question about a donation or donation receipt',idee:'My own project idea: first conversation',cooktastic:'Supporting Cooktastic','house-of-hope':'Supporting House of Hope and Glory',foerdern:'Supporting an existing project','don-bosco-sachsen':'Supporting Don Bosco Sachsen','life-choices':'Supporting Life Choices','jugendwerk-bamberg':'Supporting Don Bosco Jugendwerk Bamberg'}:{spenden:'Frage zu Spende oder Spendenbescheinigung',idee:'Eigene Förderidee – erstes Gespräch',cooktastic:'Cooktastic unterstützen','house-of-hope':'House of Hope and Glory unterstützen',foerdern:'Ein bestehendes Projekt fördern','don-bosco-sachsen':'Don Bosco Sachsen unterstützen','life-choices':'Life Choices unterstützen','jugendwerk-bamberg':'Don Bosco Jugendwerk Bamberg unterstützen'};const mail=document.querySelector('#contact-mail');if(mail&&subjects[context])mail.href='mailto:info@chance-jugend.de?subject='+encodeURIComponent(subjects[context]);
 // Explore project details through hover, keyboard focus, click or touch.
 const explorer=document.querySelector('.map-explorer');
 if(explorer){
@@ -41,7 +41,7 @@ filters.forEach(button=>button.addEventListener('click',()=>{
  document.querySelectorAll('[data-region]').forEach(item=>item.hidden=region!=='alle'&&item.dataset.region!==region);
  const count=[...document.querySelectorAll('.selected-projects .project-card')].filter(c=>!c.hidden).length;
  const directoryCount=[...document.querySelectorAll('.project-directory li')].filter(c=>!c.hidden).length;
- document.querySelector('#filter-status').textContent=count+(count===1?' Projektgeschichte · ':' Projektgeschichten · ')+directoryCount+' Einträge im Verzeichnis';
+ document.querySelector('#filter-status').textContent=EN?count+(count===1?' project story · ':' project stories · ')+directoryCount+(directoryCount===1?' entry in the directory':' entries in the directory'):count+(count===1?' Projektgeschichte · ':' Projektgeschichten · ')+directoryCount+' Einträge im Verzeichnis';
  document.querySelector('.filter-empty').hidden=count!==0;
 }));
 
@@ -50,8 +50,8 @@ copyIban?.addEventListener('click',async()=>{
  const status=document.querySelector('#copy-status');
  try{
   await navigator.clipboard.writeText('DE29770500000302378716');
-  status.textContent='Die IBAN wurde kopiert.';
+  status.textContent=EN?'IBAN copied.':'Die IBAN wurde kopiert.';
  }catch{
-  status.textContent='Bitte markieren und kopieren Sie die IBAN oben.';
+  status.textContent=EN?'Please select and copy the IBAN above.':'Bitte markieren und kopieren Sie die IBAN oben.';
  }
 });

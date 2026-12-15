@@ -104,3 +104,5 @@
 .story-body figcaption{font-size:11px;color:var(--muted);margin-top:8px}
 
 .footer-social a{border-bottom:1px solid #5c7469;padding-bottom:2px}.footer-social a:hover{color:#fff;border-color:#dee6dc}
+
+.lang-switch{font-size:12px;font-weight:700;letter-spacing:.08em;padding:6px 9px;border:1px solid #c9d2c8;border-radius:999px;color:var(--muted)}.lang-switch:hover,.lang-switch:focus-visible{color:var(--ink);border-color:var(--ink)}nav.open .lang-switch{align-self:flex-start}.legal-note{margin-top:18px;font-size:14px;color:var(--muted);max-width:60ch}
